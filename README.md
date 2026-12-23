@@ -79,5 +79,5 @@ The project demonstrates sensor interfacing, embedded programming, condition mon
 ## Project Type
 
 Embedded Systems | Industrial Monitoring | Sensor Interfacing | Arduino Simulation
-## author 
-SWHAIK THANEDAR MUJEEB
+## Author 
+SHAIK THANEDAR MUJEEB
